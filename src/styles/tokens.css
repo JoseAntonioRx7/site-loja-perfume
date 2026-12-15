@@ -1,0 +1,67 @@
+/* ESSENCE Nº 01 — tokens. Luxo silencioso: preto profundo dominante, champagne só como acento. */
+:root {
+  /* Paleta */
+  --black: #080908;
+  --graphite: #171817;
+  --graphite-2: #1f201e;
+  --champagne: #c4aa7a;
+  --champagne-soft: rgba(196, 170, 122, 0.55);
+  --ivory: #eae5dc;
+  --metal: #a8a8a2;
+
+  /* Papéis */
+  --bg: var(--black);
+  --surface: var(--graphite);
+  --text: var(--ivory);
+  --text-muted: var(--metal);
+  --text-dim: #8a8a85; /* 5.6:1 sobre --black */
+  --accent: var(--champagne);
+  --line: rgba(234, 229, 220, 0.12);
+  --line-strong: rgba(234, 229, 220, 0.24);
+  --focus: var(--champagne);
+  --error: #e0a08a;
+
+  /* Tipografia */
+  --serif: 'Cormorant Garamond', 'Bodoni Moda', Georgia, serif;
+  --sans: 'Manrope Variable', 'Manrope', 'Jost', system-ui, sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lead: clamp(1.05rem, 0.98rem + 0.3vw, 1.2rem);
+  --fs-h3: clamp(1.6rem, 1.3rem + 1vw, 2.1rem);
+  --fs-h2: clamp(2.4rem, 1.6rem + 3vw, 4.4rem);
+  --fs-h1: clamp(3.2rem, 1.8rem + 6vw, 8rem);
+  --track-label: 0.28em;
+
+  /* Espaço */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 7rem;
+  --section-y: clamp(5.5rem, 4rem + 7vw, 11rem);
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+  --container: 1240px;
+  --container-wide: 1440px;
+  --header-h: 72px;
+
+  /* Movimento (UI: 150/200/300 ms; revelações editoriais: 700 ms) */
+  --motion-150: 150ms;
+  --motion-200: 200ms;
+  --motion-300: 300ms;
+  --motion-reveal: 700ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+
+  /* Camadas */
+  --z-film-overlay: 10;
+  --z-header: 50;
+  --z-badge: 40;
+  --z-skip: 100;
+
+  color-scheme: dark;
+}
